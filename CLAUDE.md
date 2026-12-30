@@ -2,21 +2,56 @@
 
 나는 서윤진이고 덕질모아(커뮤니티)를 맡고 있다.
 
-## 폴더 구조
+## 폴더 구조와 저장소
 
-이 파일이 있는 `msa5-kujimoa` 폴더는 내 개인 공개 저장소다. 그 안의 세 폴더는 각각 따로 관리되는 팀 저장소다.
+`msa5-kujimoa` 폴더 안에 서로 따로 관리되는 Git 저장소가 네 개 있다. 어느 컴퓨터에서든 구조와 이름이 같다.
 
 ```
-msa5-kujimoa           내 개인 저장소
+msa5-kujimoa           개인 저장소
 ├─ CLAUDE.md           이 파일
-├─ references/         팀이 정한 것 (Git에 올리지 않음)
+├─ README.md           사람이 보는 폴더 사용법
 ├─ idea/               아직 내 생각인 것
-├─ msa5-kujimoa-api    팀 저장소 (백엔드)
-├─ msa5-kujimoa-client 팀 저장소 (프론트엔드)
-└─ msa5-kujimoa-docs   팀 저장소 (문서)
+├─ references/         팀이 정한 것 (Git에 올리지 않음)
+├─ msa5-kujimoa-docs   팀 저장소: 문서
+├─ msa5-kujimoa-api    팀 저장소: 백엔드
+└─ msa5-kujimoa-client 팀 저장소: 프론트엔드
 ```
+
+| 구분 | 폴더 | GitHub 주소 | 브랜치 | 누가 보나 |
+| --- | --- | --- | --- | --- |
+| 개인 | `msa5-kujimoa` | `Gongrym/kujimoa-personal` | `main` | 나만 쓴다. 공개라서 누구나 볼 수 있다 |
+| 팀 | `msa5-kujimoa-docs` | `msa5-kujimoa/msa5-kujimoa-docs` | `work/syj` | 팀원이 함께 쓴다 |
+| 팀 | `msa5-kujimoa-api` | `msa5-kujimoa/msa5-kujimoa-api` | `work/syj` | 팀원이 함께 쓴다 |
+| 팀 | `msa5-kujimoa-client` | `msa5-kujimoa/msa5-kujimoa-client` | `work/syj` | 팀원이 함께 쓴다 |
 
 아래에 나오는 `references/`와 `idea/`는 이 파일과 같은 폴더에 있다. 팀 저장소 안에서 Claude Code를 열었다면 한 칸 위인 `../references/`, `../idea/`다. `reviews/`는 작업 중인 팀 저장소 안의 폴더다.
+
+## 내가 쓰는 말
+
+| 내가 하는 말 | 뜻 |
+| --- | --- |
+| 개인, 개인 깃, 내 레포, 포폴, 최상위 | `msa5-kujimoa` (`kujimoa-personal`) |
+| 팀, 팀 공용, 공용, 팀 깃 | 팀 저장소 세 개 전부 |
+| 문서, 설계, 독스 | `msa5-kujimoa-docs` |
+| 백, 백엔드, api | `msa5-kujimoa-api` |
+| 프론트, 클라이언트 | `msa5-kujimoa-client` |
+| 레퍼런스, 회의 자료, 노션 자료 | `references/` |
+| 아이디어, 기획안 | `idea/` |
+| 하네스 | 이 `CLAUDE.md`와 팀 저장소의 `.claude/skills/` |
+| 내 브랜치 | 팀 저장소에서는 `work/syj`, 개인 저장소에서는 `main` |
+| 최신으로 받아줘 | 네 저장소에서 각각 `git pull`. 커밋하지 않은 수정이 있으면 먼저 알린다 |
+| 다 올라갔어? | 네 저장소에서 커밋 안 한 파일과 push 안 한 커밋이 있는지 확인만 한다 |
+
+- “올려줘”라고만 해서 어느 저장소인지 알 수 없으면 묻는다. 바뀐 파일이 한 저장소에만 있으면 그 저장소 이름을 말하고 진행한다.
+- 여러 저장소에 올릴 때는 저장소마다 따로 커밋하고, 어디에 무엇을 올렸는지 나눠서 알려 준다.
+
+## 자료를 쓰는 순서
+
+`references/`, `idea/` → docs의 명세서 → api와 client의 코드
+
+- 명세서는 `references/`에서 결정된 내용으로 docs에 쓴다. `idea/`는 내가 넣으라고 한 것만 넣는다.
+- api와 client의 코드는 docs의 명세서를 기준으로 짠다.
+- 명세서에 없는 내용은 회의록으로 추측해서 코드로 만들지 말고 먼저 묻는다.
 
 ## 작업 전에 읽기
 
